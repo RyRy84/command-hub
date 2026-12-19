@@ -28,10 +28,10 @@
     "name": "Schwab Dividend"
   },
   "FXAIX": {
-    "price": 250.66,
+    "price": 253.47,
     "prev_close": 242.9,
-    "change": 7.76,
-    "change_pct": 3.1947,
+    "change": 10.57,
+    "change_pct": 4.3516,
     "name": "Fidelity S&P 500"
   },
   "MAGS": {
@@ -48,5 +48,5 @@
     "change_pct": 2.1896,
     "name": "Fidelity Crypto"
   },
-  "updated": "2026-12-18T22:29:29.578440+00:00"
+  "updated": "2026-12-19T01:37:21.403988+00:00"
 }
