@@ -21,32 +21,32 @@
     "name": "NVIDIA"
   },
   "SCHD": {
-    "price": 34.965,
+    "price": 34.97,
     "prev_close": 34.95,
-    "change": 0.015,
-    "change_pct": 0.0429,
+    "change": 0.02,
+    "change_pct": 0.0572,
     "name": "Schwab Dividend"
   },
   "FXAIX": {
-    "price": 257.6,
+    "price": 256.72,
     "prev_close": 258.01,
-    "change": -0.41,
-    "change_pct": -0.1589,
+    "change": -1.29,
+    "change_pct": -0.5,
     "name": "Fidelity S&P 500"
   },
   "MAGS": {
-    "price": 66.9531,
+    "price": 66.96,
     "prev_close": 67.37,
-    "change": -0.4169,
-    "change_pct": -0.6188,
+    "change": -0.41,
+    "change_pct": -0.6086,
     "name": "Magnificent 7 ETF"
   },
   "FBTC": {
-    "price": 41.65,
+    "price": 41.64,
     "prev_close": 42.71,
-    "change": -1.06,
-    "change_pct": -2.4819,
+    "change": -1.07,
+    "change_pct": -2.5053,
     "name": "Fidelity Crypto"
   },
-  "updated": "2026-12-29T21:07:29.431294+00:00"
+  "updated": "2026-12-30T01:53:27.164519+00:00"
 }
