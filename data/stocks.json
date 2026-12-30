@@ -1,52 +1,52 @@
 {
   "TSLA": {
-    "price": 384.24,
-    "prev_close": 384.78,
-    "change": -0.54,
-    "change_pct": -0.1403,
+    "price": 386.25,
+    "prev_close": 383.15,
+    "change": 3.1,
+    "change_pct": 0.8091,
     "name": "Tesla"
   },
   "INTC": {
-    "price": 57.5,
-    "prev_close": 58.4,
-    "change": -0.9,
-    "change_pct": -1.5411,
+    "price": 56.79,
+    "prev_close": 57.337,
+    "change": -0.547,
+    "change_pct": -0.954,
     "name": "Intel"
   },
   "NVDA": {
-    "price": 140.11,
-    "prev_close": 141.9091,
-    "change": -1.7991,
-    "change_pct": -1.2678,
+    "price": 136.52,
+    "prev_close": 139.7114,
+    "change": -3.1914,
+    "change_pct": -2.2843,
     "name": "NVIDIA"
   },
   "SCHD": {
-    "price": 34.97,
-    "prev_close": 34.95,
-    "change": 0.02,
-    "change_pct": 0.0572,
+    "price": 34.725,
+    "prev_close": 34.9699,
+    "change": -0.2449,
+    "change_pct": -0.7003,
     "name": "Schwab Dividend"
   },
   "FXAIX": {
     "price": 256.72,
-    "prev_close": 258.01,
-    "change": -1.29,
-    "change_pct": -0.5,
+    "prev_close": 257.6,
+    "change": -0.88,
+    "change_pct": -0.3416,
     "name": "Fidelity S&P 500"
   },
   "MAGS": {
-    "price": 66.96,
-    "prev_close": 67.37,
-    "change": -0.41,
-    "change_pct": -0.6086,
+    "price": 65.585,
+    "prev_close": 66.8,
+    "change": -1.215,
+    "change_pct": -1.8189,
     "name": "Magnificent 7 ETF"
   },
   "FBTC": {
-    "price": 41.64,
-    "prev_close": 42.71,
-    "change": -1.07,
-    "change_pct": -2.5053,
+    "price": 41.96,
+    "prev_close": 41.76,
+    "change": 0.2,
+    "change_pct": 0.4789,
     "name": "Fidelity Crypto"
   },
-  "updated": "2026-12-30T01:53:27.164519+00:00"
+  "updated": "2026-12-30T20:38:18.099116+00:00"
 }
