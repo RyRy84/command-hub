@@ -29,9 +29,9 @@
   },
   "FXAIX": {
     "price": 252.31,
-    "prev_close": 256.72,
-    "change": -4.41,
-    "change_pct": -1.7178,
+    "prev_close": 254.57,
+    "change": -2.26,
+    "change_pct": -0.8878,
     "name": "Fidelity S&P 500"
   },
   "MAGS": {
@@ -48,5 +48,5 @@
     "change_pct": -1.4286,
     "name": "Fidelity Crypto"
   },
-  "updated": "2027-01-01T01:50:36.986870+00:00"
+  "updated": "2027-01-01T21:14:13.981069+00:00"
 }
